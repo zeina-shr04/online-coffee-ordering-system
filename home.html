@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+   
+
+    <title>MUG&FOAM</title>
+    <style>
+         /* navbar beg */
+         body{
+            overflow-x: hidden;
+         }
+         div{
+            display:inline-block;
+           
+        }
+        .topnav table tr th a{
+           
+            color:#301b0a;
+           text-decoration: none;
+           transition-delay: 0.2s;
+           transition-property: text-decoration;
+        }
+        .topnav table tr th a:hover{
+            color: #b1774b;
+            text-decoration: underline;
+        }
+        .topnav {
+            background-color: #faf2e2f4;
+       
+            width:99%;
+            height:70px;
+            font-size: 20px;
+            border-radius: 7px;
+            padding:20px 0px 20px 20px;
+        }
+
+        .table,th{
+            width:100%;
+            text-align:center;
+           
+            
+        }
+        .button1 {background-color:#301b0a;
+            color:white;
+            border-radius: 30px;
+            width:100px;
+            height: 50px;
+            transition-delay: 0.3s;
+
+        }
+        .button1:hover{
+            background-color: #b1774b;
+            color: #301b0a;
+            cursor: pointer;
+        }
+        /* navbar end */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+           
+        }
+        .first{
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+        .firstpic{
+            height: 100vh;
+            width: 100vw;
+            object-fit: cover;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+        .nah{
+            position: absolute;
+            text-align: center;
+            z-index: 5;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .nah h1{
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 60px;
+            font-weight: 500;
+            color: #ffeac5;
+        }
+        .nah h2{
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 35px;
+            margin: 30px 0px;
+            color: #ffdbb5;
+            
+        }
+        .nah button{
+            padding: 10px 20px;
+            background-color: #603f26;
+            color: #ffeac5;
+            border-radius: 10px;
+            outline: none;
+            border: none;
+        }
+        .second{
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            background-color: #603f26;
+        }
+        .secondpic{
+            position: relative;
+            float: left;
+            width: 600px;
+            margin-left: 0px;
+            margin-top: 25px;
+            margin-bottom: 25px;
+        }
+        .raccon{
+            text-align: center;
+            z-index: 5;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            justify-content: flex-end;
+            width: 50%;
+        }
+        .raccon h1{
+            font-family: 'Times New Roman', Times, serif;
+            text-align: left;
+            font-size: 55px;
+            font-weight: 500;
+            color: #ffeac5;
+        }
+        .raccon p{
+            font-family: 'Times New Roman', Times, serif;
+            text-align: center;
+            font-size: 32px;
+            margin: 30px 30px;
+            color: #ffdbb5;
+        }
+        .third{
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+            display: block;
+            justify-content: center;
+            background-color: #ffdbb5;
+        }
+        .thirdpic{
+            position: relative;
+            float: right;
+            width: 500px;
+            margin-right: 25px;
+            margin-top: 25px;
+            margin-bottom: 25px;
+        }
+        .meh{
+            text-align: center;
+            z-index: 5;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            justify-content: flex-end;
+            width: 60%;
+        }
+        .meh h4{
+            font-family: 'Times New Roman', Times, serif;
+            text-align: left;
+            font-size: 50px;
+            font-weight: 500;
+            color: #603f26;
+        }
+        
+        .meh p{
+            font-family: 'Times New Roman', Times, serif;
+            text-align: center;
+            font-size: 32px;
+            margin: 30px 0px;
+            color: #603f26;
+        }
+        
+        .fourth{
+            position: relative;
+            display: flex;
+            justify-content: center;
+            background-color: #603f26;
+        }
+        .contact-info h2{
+            font-family: 'Times New Roman', Times, serif;
+            text-align: left;
+            font-size: 21px;
+            font-weight: 500;
+            
+        }
+        .contact-info p{
+            font-family: 'Times New Roman', Times, serif;
+            text-align: center;
+            float: left;
+            font-size: 19px;
+            font-weight: 500;
+            
+        }
+      
+        .Insatgram{
+            position: relative;
+            float: right;
+            background-color: #603f26;
+            width: 100px;
+            margin-right: 25px;
+            margin-top: 25px;
+            margin-bottom: 25px;
+        }
+        .social-media a{
+            background-color: #603f26;
+            display: flex;
+            font-size: 19px;
+            text-decoration: none;
+            text-align: right;
+            position: relative;
+            color: #ffdbb5;
+        }
+        .social-media h3{
+            font-family: 'Times New Roman', Times, serif;
+            text-align: right;
+            float: right;
+            font-size: 22px;
+            font-weight: 500;
+            color: #ffdbb5;
+        }
+        .copyright p{
+            background-color: black;
+            color: aliceblue;
+            text-align: center;}
+   /* footer */
+.main22{
+    
+    background-color: bisque;
+    width: 100%;
+    text-align: center;
+}
+
+.content22,.list22,li,a{
+            color: rgb(150, 108, 0);
+            text-decoration: none;
+            text-align: center;
+           font-style: none;
+            list-style: none;
+          
+          
+            
+
+        }
+        .lower22{
+            background-color: rgb(150, 108, 0) ;
+            text-align: center;
+            color: black;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+      <!-- navbar beg -->
+      <div class="topnav">
+        <table>
+            <tr>
+                <th style="width:2%;"><img src="images/Mug&Foam.png" width="40px"></th>
+                <th style="width:15%;"><a href="home.html">Home</a></th>
+                <th style="width:15%;"><a href="login.html">Login</a></th>
+                <th class="selectt" style="width:15%;"><a href="menu.html">Menu</a></th>
+                    
+
+              
+                <th style="width:15%;"><a href="contact.html">Contact us</a></th>
+                <th style="width:15%;"></th>
+                <th style="width:13%;"><a href="signup.html"><button class="button1">SIGN IN</button></a></th>
+            </tr>
+        </table>
+    </div>
+    <!-- navbar end -->
+    <home>
+        <section class="first">
+            <img class="firstpic" src="https://restaurantindia.s3.ap-south-1.amazonaws.com/s3fs-public/inline-images/Bc4.jpg" alt=" main">
+            <div class="nah">
+                <h1>
+                    MUG & FOAM
+                </h1>
+                <h2>
+                    Life happens, coffe helps.
+                </h2>
+                <a  href="menu.html"><button class="explore">Explore our menu</button></a>
+            </div>
+        </section>
+        <section class="second">
+            <img class="secondpic" src="https://frostingandfettuccine.com/wp-content/uploads/2022/12/Caramel-Iced-Coffee-6-683x1024.jpg" alt="iced coffee">
+            <div class="raccon">
+            <h1>OUR STORY</h1>
+            <p>
+                We work with and for the people and capture the hearts of people through the experiences they have. The concept was born in the homely heart of Egypt, Cairo and founded as Cup & Cake in 2023 (a quaint coffee & cake shop) but the immediate success and demand created a need for a larger offering, creating MUG & FOAM in 2024. Merihan, Farah and Malak, the founders, dedicated their lives to creating inviting environments & wholesome foods using quality ingredients, authentic recipes, organic produce, all served in generous portions with a promise of ‘Grandma’s Goodness’.
+            </p>
+            </div>
+        </section>
+        <section class="third">
+            <img class="thirdpic" src="https://static1.squarespace.com/static/60a50f4518844e32d8c33c5f/t/6436392e73394263f30724bb/1681275182303/IMG_6490.jpeg?format=1500w" alt="coffe dude">
+            <div class="meh">
+            <h4>
+            Mission & Vision
+            </h4>
+            <p>Mission:<br/> hold a passion for executing everything we do with the utmost care and a quality that persists above all, having the main axis to enjoy every detail and experience. We aim to provide a place where honesty and quality are perceived with such a pleasant atmosphere that stimulates the senses and cultivates a desire to share stories in a wonderful environment.</p>
+            <p>Vision:<br/> a passion with our customers that involves great pleasure for food, experiences and personal well-being. With an objective of continuing to grow and share naturally, creating a brand that thanks people who identify with us and share those special moments. A brand that will travel globally and become somewhere that our beloved customers identify as their second home, wherever they find us.</p>
+            </div>
+        </section>
+    </home>
+
+
+
+    <footer>
+        <div class="main22">
+            <div class="content22">
+                <ul class="list22">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="signup.html.html">signup</a></li>
+                    <li><a href="login.html">log in</a></li>
+                    <li><a href="contact.html">Contact us</a></li>
+                
+                </ul>
+             
+            </div>
+         
+            <div class="lower22">
+                <p>2024 your company. All rigts are resrved</p>
+            </div>
+        </div>
+  
+    </footer>
+
+    
+ 
+</body>
+</html>
